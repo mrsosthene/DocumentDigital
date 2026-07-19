@@ -1,0 +1,11 @@
+# Secret : hash du mot de passe, recréé automatiquement au premier lancement
+config.json
+
+# Sauvegardes locales
+*.bak
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
